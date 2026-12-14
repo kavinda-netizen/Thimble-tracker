@@ -1,0 +1,17 @@
+BUILD THE APK USING ONLY YOUR ANDROID PHONE
+
+1. Create/sign in to a GitHub account in your phone browser: https://github.com
+2. Create a NEW repository. Name it ThimbleTracker. Set it to Private or Public.
+3. Upload the CONTENTS of this project folder to the repository (not the outer folder itself).
+   Make sure the .github/workflows/android.yml file is uploaded too.
+4. Open the repository's Actions tab. Select "Build Thimble Tracker APK".
+5. Tap "Run workflow" if it has not started automatically after upload.
+6. Wait until the workflow finishes with a green check mark.
+7. Open the completed workflow run, scroll to Artifacts, and download
+   ThimbleTracker-debug-apk. Extract the ZIP and install app-debug.apk.
+8. If Android blocks installation, allow your browser/file manager to install unknown apps.
+
+NOTES
+- This is a starter red-pixel detector, not a trained model for the game.
+- It only marks red pixels visible on screen; it cannot track a ball hidden under a cup.
+- Android's screen-capture permission must be approved each time tracking starts.
